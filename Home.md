@@ -2,7 +2,7 @@
 
 <div align="center">
 
-🇻🇳 Tiếng Việt | [🇺🇸 English](./readme_en.md)
+🇻🇳 Tiếng Việt | [🇺🇸 English](Home-EN)
 
 **[📢 Nhóm Hỗ trợ](https://t.me/+p-d0qfGRbX4wNzJl)**
 *Tham gia để thảo luận và nhận hỗ trợ*
@@ -18,13 +18,13 @@
 ### 🖥️ Giao diện Máy tính
 | | |
 | :---: | :---: |
-| <img src="preview/preview.jpg" width="100%"> | <img src="preview/preview-2.jpg" width="100%"> |
-| <img src="preview/preview-3.jpg" width="100%"> | <img src="preview/preview-4.jpg" width="100%"> |
+| <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview.jpg" width="100%"> | <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-2.jpg" width="100%"> |
+| <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-3.jpg" width="100%"> | <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-4.jpg" width="100%"> |
 
 ### 📱 Giao diện Điện thoại
 | | | | | |
 | :---: | :---: | :---: | :---: | :---: |
-| <img src="preview/preview-5.jpg" width="100%"> | <img src="preview/preview-6.jpg" width="100%"> | <img src="preview/preview-7.jpg" width="100%"> | <img src="preview/preview-8.jpg" width="100%"> | <img src="preview/preview-9.jpg" width="100%"> |
+| <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-5.jpg" width="100%"> | <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-6.jpg" width="100%"> | <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-7.jpg" width="100%"> | <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-8.jpg" width="100%"> | <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-9.jpg" width="100%"> |
 
 ---
 
@@ -69,11 +69,11 @@ Tải [**`auto-install.bat`**](https://raw.githubusercontent.com/dabeecao/telecl
 
 Để biết thêm chi tiết về cấu hình và các phương pháp cài đặt khác, vui lòng xem tài liệu:
 
-*   [🛠️ **Hướng dẫn cài đặt**](./docs/Installation.md) (Binary, Windows, Linux...)
-*   [⚙️ **Hướng dẫn cấu hình**](./docs/Configuration.md) (.env, Nginx Proxy...)
-*   [🐳 **Triển khai với Docker**](./docs/Docker.md) (Docker Run, Compose)
-*   [🔌 **Tài liệu API**](./docs/API.md) (Hướng dẫn Upload API)
-*   [🛠️ **Phát triển & Bản dịch**](./docs/Development.md) (Build từ nguồn, Đóng góp)
+*   [🛠️ **Hướng dẫn cài đặt**](Installation) (Binary, Windows, Linux...)
+*   [⚙️ **Hướng dẫn cấu hình**](Configuration) (.env, Nginx Proxy...)
+*   [🐳 **Triển khai với Docker**](Docker) (Docker Run, Compose)
+*   [🔌 **Tài liệu API**](API) (Hướng dẫn Upload API)
+*   [🛠️ **Phát triển & Bản dịch**](Development) (Build từ nguồn, Đóng góp)
 
 ---
 

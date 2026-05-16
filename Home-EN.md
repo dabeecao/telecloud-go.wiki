@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[🇻🇳 Tiếng Việt](./readme.md) | 🇺🇸 English
+[🇻🇳 Tiếng Việt](Home) | 🇺🇸 English
 
 **[📢 Support Group](https://t.me/+p-d0qfGRbX4wNzJl)**
 *Join the group to discuss and get support*
@@ -18,13 +18,13 @@
 ### 🖥️ Desktop Interface
 | | |
 | :---: | :---: |
-| <img src="preview/preview.jpg" width="100%"> | <img src="preview/preview-2.jpg" width="100%"> |
-| <img src="preview/preview-3.jpg" width="100%"> | <img src="preview/preview-4.jpg" width="100%"> |
+| <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview.jpg" width="100%"> | <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-2.jpg" width="100%"> |
+| <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-3.jpg" width="100%"> | <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-4.jpg" width="100%"> |
 
 ### 📱 Mobile Interface
 | | | | | |
 | :---: | :---: | :---: | :---: | :---: |
-| <img src="preview/preview-5.jpg" width="100%"> | <img src="preview/preview-6.jpg" width="100%"> | <img src="preview/preview-7.jpg" width="100%"> | <img src="preview/preview-8.jpg" width="100%"> | <img src="preview/preview-9.jpg" width="100%"> |
+| <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-5.jpg" width="100%"> | <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-6.jpg" width="100%"> | <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-7.jpg" width="100%"> | <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-8.jpg" width="100%"> | <img src="https://raw.githubusercontent.com/dabeecao/telecloud-go/main/preview/preview-9.jpg" width="100%"> |
 
 ---
 
@@ -69,11 +69,11 @@ Download [**`auto-install-en.bat`**](https://raw.githubusercontent.com/dabeecao/
 
 For configuration details and alternative installation methods, please refer to the documentation:
 
-*   [🛠️ **Installation Guide**](./docs/Installation.md) (Binary, Windows, Linux...)
-*   [⚙️ **Configuration Guide**](./docs/Configuration.md) (.env, Nginx Proxy...)
-*   [🐳 **Docker Deployment**](./docs/Docker.md) (Docker Run, Compose)
-*   [🔌 **API Documentation**](./docs/API.md) (Upload API Guide)
-*   [🛠️ **Development & Localization**](./docs/Development.md) (Build from source, Contribute)
+*   [🛠️ **Installation Guide**](Installation) (Binary, Windows, Linux...)
+*   [⚙️ **Configuration Guide**](Configuration) (.env, Nginx Proxy...)
+*   [🐳 **Docker Deployment**](Docker) (Docker Run, Compose)
+*   [🔌 **API Documentation**](API) (Upload API Guide)
+*   [🛠️ **Development & Localization**](Development) (Build from source, Contribute)
 
 ---
 
