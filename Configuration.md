@@ -13,6 +13,7 @@ Sao chép tệp `env.example` thành `.env` trong thư mục chứa file thực 
 
 *   `API_ID` & `API_HASH`: **Mặc định đã được nhúng sẵn trong tất cả các bản phát hành Binary và Docker Image chính thức**. Người dùng thông thường **KHÔNG CẦN CẤU HÌNH** và có thể đăng nhập ngay lập tức. Tùy chọn này chỉ dành cho Nhà phát triển hoặc Người dùng nâng cao muốn tự biên dịch hoặc sử dụng thông tin API riêng (cấu hình qua phần *Cài đặt nâng cao* trên Web Setup hoặc dùng `-ldflags` khi build). Không còn hỗ trợ khai báo qua tệp `.env`.
 *   `LOG_GROUP_ID`: (Tùy chọn) ID nhóm/kênh lưu file hoặc điền `me`. Nếu để trống, bạn có thể thiết lập qua giao diện Web Setup.
+    *   **Cách lấy LOG_GROUP_ID**: Tạo một nhóm Telegram mới, nhớ bật cho phép hiển thị lịch sử trong cài đặt nhóm, sử dụng bot `@get_all_telegram_id_bot`, thêm bot này vào nhóm và gửi lệnh `/getid`. ID nhóm sẽ được hiển thị dưới dạng `-100xxxxxxxxxx`, trong đó phần `-100xxx` là LOG_GROUP_ID. Hoặc bạn có thể để mặc định `me` để lưu vào phần tin nhắn đã lưu (nhưng lưu kiểu này sẽ làm rối hết các tin đã lưu của bạn).
 *   `PORT`: Cổng muốn chạy ứng dụng (mặc định: 8091).
 *   `TG_UPLOAD_THREADS`: (Tùy chọn) Số luồng upload đồng thời cho mỗi file part. Mặc định là `2`. Có thể tăng lên `4` nếu mạng mạnh.
 *   `BOT_TOKENS`: **Không còn hỗ trợ cấu hình qua tệp .env**. Thay vào đó, bạn có thể dễ dàng quản lý và thêm các Bot phụ (Bot Pool) một cách trực quan trong phần *Cấu hình Bot Pool* ở trang Cài đặt của Admin trên giao diện Web, giúp phân phối tải trọng và tăng tốc độ tối đa.
@@ -87,6 +88,7 @@ Copy `env.example` to `.env` in the binary directory and fill in your details:
 
 *   `API_ID` & `API_HASH`: **Already embedded by default in all official Binary and Docker Image releases**. General users **DO NOT NEED TO CONFIGURE** these and can log in immediately. These options are strictly for Developers or Advanced Users who wish to compile from source or use their own custom API credentials (via the *Advanced settings* section in Web Setup or via `-ldflags` during build). No longer supported in the `.env` file.
 *   `LOG_GROUP_ID`: (Optional) ID of storage group or `me`. If empty, you can configure via Web Setup.
+    *   **How to get LOG_GROUP_ID**: Create a new Telegram group, make sure to enable "Chat History" in the group settings, add bot `@get_all_telegram_id_bot` to the group and send `/getid`. The group ID will be displayed in the format `-100xxxxxxxxxx`, which is your LOG_GROUP_ID. Or keep it as `me` (will clutter your Saved Messages).
 *   `PORT`: Application port (default: 8091).
 *   `TG_UPLOAD_THREADS`: (Optional) Concurrent upload threads per part. Default: `2`.
 *   `BOT_TOKENS`: **No longer supported via the .env file**. Instead, you can easily configure and manage secondary bots (Bot Pool) dynamically and securely via the *Bot Pool Settings* section in the Admin Settings dashboard within the Web UI to maximize speeds.

@@ -112,8 +112,9 @@ Dự án sử dụng các thư viện tuyệt vời:
 * [TailwindCSS](https://github.com/tailwindlabs/tailwindcss): A utility-first CSS framework.
 * [plyr](https://github.com/sampotts/plyr): A simple HTML5 media player.
 * [Artplayer.js](https://github.com/zhw2590582/ArtPlayer): Modern and full-featured HTML5 video player.
+* [PDF.js](https://github.com/mozilla/pdf.js): HTML5 PDF reader and viewer.
 * [Prism.js](https://github.com/PrismJS/prism): Lightweight, extensible syntax highlighter.
-* [FontAwesome](https://fontawesome.com): Bộ biểu tượng phổ biến nhất thế giới.
+* [FontAwesome](https://fontawesome.com): The world's most popular icon set.
 * [yt-dlp](https://github.com/yt-dlp/yt-dlp): Audio/video downloader.
 * [aria2](https://github.com/aria2/aria2): Multi-protocol download utility.
 * [Google Fonts (Nunito)](https://fonts.google.com/specimen/Nunito): Modern sans-serif typeface.

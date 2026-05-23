@@ -19,15 +19,16 @@ Docker xử lý toàn bộ quá trình build mà không cần cài đặt Go hay
    ```
 
 #### Phương pháp 2: Build thủ công (Native)
-1. Cài đặt **Golang (1.24+)** và **Node.js**.
+1. Cài đặt **Golang (1.26+)** và **Bun**.
 2. Clone với `--recursive` (Bắt buộc để lấy code frontend):
    `git clone --recursive https://github.com/dabeecao/telecloud-go.git`
 3. Build Frontend:
    ```bash
    cd web
-   npm install
-   npm run build
+   bun install
+   bun run build.js
    cd ..
+   # Hoặc đơn giản là chạy `make frontend` ở thư mục gốc
    ```
 4. Build Backend:
    ```bash
@@ -66,8 +67,8 @@ Mã nguồn frontend nằm ở repo: [**dabeecao/telecloud-frontend**](https://g
 2. `sudo docker build --build-arg DEFAULT_API_ID=your_api_id --build-arg DEFAULT_API_HASH=your_api_hash -t telecloud:local .`
 
 #### Method 2: Manual Build
-1. Install **Golang (1.24+)** and **Node.js**.
-2. Build frontend in `web/` using `npm install && npm run build`.
+1. Install **Golang (1.26+)** and **Bun**.
+2. Build frontend in `web/` using `bun install && bun run build.js` (or `make frontend` in root).
 3. Run `go mod tidy` and `go build -o telecloud` in root.
 
 ##### Injecting default API credentials during local build:

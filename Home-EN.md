@@ -112,6 +112,7 @@ This project uses amazing libraries:
 * [TailwindCSS](https://github.com/tailwindlabs/tailwindcss): Utility-first CSS framework
 * [plyr](https://github.com/sampotts/plyr): HTML5 media player
 * [Artplayer.js](https://github.com/zhw2590582/ArtPlayer): Modern and full-featured HTML5 video player.
+* [PDF.js](https://github.com/mozilla/pdf.js): HTML5 PDF reader and viewer.
 * [Prism.js](https://github.com/PrismJS/prism): Lightweight, extensible syntax highlighter.
 * [FontAwesome](https://fontawesome.com): The world's most popular icon set.
 * [yt-dlp](https://github.com/yt-dlp/yt-dlp): Audio/video downloader.
