@@ -11,6 +11,9 @@
 
 **TeleCloud** là một dự án sử dụng dung lượng lưu trữ của Telegram để lưu trữ và quản lý tệp. Được viết lại hoàn toàn bằng Golang, đem lại hiệu năng xuất sắc và sử dụng bộ nhớ cực thấp.
 
+> [!TIP]
+> **Phiên bản Client Mobile:** Dự án hiện đã có phiên bản client dành cho điện thoại di động, [tải và xem hướng dẫn tại đây](MobileClient).
+
 > [!IMPORTANT]
 > **Thay đổi từ phiên bản 3.7.0**
 > Kể từ v3.7.0, **App ID, API Hash** và **Bot Token (Bot Pool)** không còn cấu hình trong file `.env` nữa — tất cả được quản lý trực tiếp trong **Giao diện Cài đặt** của ứng dụng:
@@ -95,6 +98,7 @@ Download [**`auto-install-en.bat`**](https://raw.githubusercontent.com/dabeecao/
 *   [🛠️ **Hướng dẫn cài đặt**](Installation) (Binary, Windows, Linux...)
 *   [⚙️ **Hướng dẫn cấu hình**](Configuration) (.env, Nginx Proxy...)
 *   [🐳 **Triển khai với Docker**](Docker) (Docker Run, Compose)
+*   [📱 **Client di động**](MobileClient) (Hướng dẫn cài đặt & Kết nối)
 *   [🔌 **Tài liệu API**](API) (Hướng dẫn Upload API)
 *   [🔐 **Chính sách bảo mật**](Security) (Mã hóa, Hardening & Cảnh báo)
 *   [🛠️ **Phát triển & Bản dịch**](Development) (Build từ nguồn, Đóng góp)
